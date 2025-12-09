@@ -1,0 +1,117 @@
+/* ================================
+   CONTACTO - ESTILOS ESPECÍFICOS
+================================ */
+
+.seccion-contacto {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 900px;   /* ← ANTES 600 */
+}
+
+.formulario-contacto label {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    font-weight: bold;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.formulario-contacto textarea {
+    height: 120px;
+}
+
+.formulario-contacto button {
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #d62828;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+.formulario-contacto button:hover {
+    background-color: #9d1e1e;
+}
+
+/* Mapa */
+.iframe-container {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.iframe-container iframe {
+    width: 100%;
+    max-width: 800px;
+    height: 350px;
+    border: none;
+}
+
+
+/* =======================
+     MEDIA QUERIES
+======================= */
+
+@media (max-width: 600px) {
+    .seccion-contacto h2 {
+        font-size: 24px;
+    }
+
+    .formulario-contacto {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .iframe-container iframe {
+        height: 250px;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+    .seccion-contacto {
+        padding: 30px;
+    }
+
+    .formulario-contacto {
+        max-width: 80%;
+    }
+
+    .iframe-container iframe {
+        height: 300px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .seccion-contacto {
+        max-width: 1000px;
+    }
+
+    .formulario-contacto {
+        max-width: 600px;
+    }
+
+    .iframe-container iframe {
+        height: 400px;
+    }
+}

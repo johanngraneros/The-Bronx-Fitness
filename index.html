@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Icono -->
+    <link rel="icon" href="imagenes/logo_sin_fondo.png" type="image/png">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome para los iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>THE BRONX FITNESS</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="titulo-header">
+            <h1>The Bronx Fitness</h1>
+            <h2>Tu lugar para ponerte en forma</h2>
+        </div>
+        <img src="imagenes/logo_sin_fondo.png" alt="Logo del gimnasio">
+    </header>
+
+    <!-- NAV -->
+    <nav class="nav-bar">
+
+    <ul class="flex-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+
+    <div class="carrito-icono">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="contador-carrito">0</span>
+    </div>
+
+   <div class="panel-carrito" id="panel-carrito">
+    <h3>Tu Carrito</h3>
+    <div id="lista-carrito"></div>
+
+    <button id="cerrar-carrito">Cerrar</button>
+    <button id="vaciar-carrito" class="btn-vaciar">Vaciar carrito</button>
+</div>
+</nav>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- INICIO -->
+        <section id="inicio">
+            <h3>Inicio</h3>
+            <p>Bienvenido a nuestro gimnasio, donde te ayudamos a alcanzar tus objetivos de fitness con las mejores instalaciones y entrenadores profesionales.</p>
+
+            <video src="videos/inicio-gym.mp4" controls>
+                ¡Nuestra casa!
+            </video>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="galeria-servicios">
+            <h3>Servicios</h3>
+
+            <div class="galeria">
+
+                <div class="card">
+                    <img src="imagenes/personal_trainer.jpg" alt="Entrenamiento Personal">
+                    <h4>Entrenamiento Personal</h4>
+                    <p>Rutinas personalizadas con seguimiento profesional.</p>
+                </div>
+
+                <div class="card">
+                    <img src="imagenes/functional.jpg" alt="Functional">
+                    <h4>Functional</h4>
+                    <p>Movilidad y rendimiento funcional para tu día a día.</p>
+                </div>
+
+                <div class="card">
+                    <img src="imagenes/musculacion_gym.jpg" alt="Musculación">
+                    <h4>Musculación</h4>
+                    <p>Entrenamientos de fuerza para ganar masa muscular.</p>
+                </div>
+
+                <div class="card">
+                    <img src="imagenes/BOXEO_GYM.jpg" alt="Boxeo">
+                    <h4>Boxeo</h4>
+                    <p>Resistencia, reflejos y disciplina en cada golpe.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PRODUCTOS -->
+        <section id="productos">
+            <h3>Productos</h3>
+
+            <div class="tarjetas-producto">
+
+                <article class="tarjeta">
+                    <img src="imagenes/proteina_en_polvo.jpg" alt="Proteína Whey">
+                    <h4 class="nombre-producto">Proteína Whey</h4>
+                    <p class="descripcion">Suplemento ideal para recuperación muscular post entrenamiento.</p>
+                    <p class="precio">$35.00</p>
+                    <button><i class="fas fa-cart-plus"></i> Agregar al carrito</button>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="imagenes/Creatina.jpg" alt="Creatina">
+                    <h4 class="nombre-producto">Creatina</h4>
+                    <p class="descripcion">Suplemento para aumentar la fuerza y masa muscular.</p>
+                    <p class="precio">$25.00</p>
+                    <button><i class="fas fa-cart-plus"></i> Agregar al carrito</button>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="imagenes/suplemento_gym.jpg" alt="Shaker deportivo">
+                    <h4 class="nombre-producto">Shaker deportivo</h4>
+                    <p class="descripcion">Mezclador práctico para tus batidos de proteína.</p>
+                    <p class="precio">$10.00</p>
+                    <button><i class="fas fa-cart-plus"></i> Agregar al carrito</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PRECIOS -->
+        <section id="precios">
+            <h3>Precios</h3>
+
+            <p>
+                Musculación Mensual: $50 |
+                Musculación Anual: $500 |
+                Personalizado: $15 por clase |
+                Mes Functional: $20 |
+                Mes Boxeo: $20
+            </p>
+        </section>
+
+        <!-- RESEÑAS -->
+      <section class="reseñas" id="reseñas">
+    <h3>Reseñas</h3>
+
+    <div class="grid-reseñas">
+
+        <div class="review">
+            <p class="texto">"El mejor gimnasio de la ciudad!"</p>
+            <p class="autor">- Juan P.</p>
+        </div>
+
+        <div class="review">
+            <p class="texto">"Entrenadores muy profesionales y un ambiente agradable."</p>
+            <p class="autor">- María G.</p>
+        </div>
+
+        <div class="review">
+            <p class="texto">"Las máquinas siempre limpias y en excelente estado."</p>
+            <p class="autor">- Rodrigo S.</p>
+        </div>
+
+        <div class="review">
+            <p class="texto">"El ambiente te motiva a mejorar cada día."</p>
+            <p class="autor">- Carla M.</p>
+        </div>
+
+    </div>
+</section>
+
+        
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2024 THE BRONX FITNESS. Todos los derechos reservados.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

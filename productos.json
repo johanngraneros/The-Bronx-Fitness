@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "nombre": "Proteína Whey",
+        "precio": 25000,
+        "imagen": "imagenes/proteina_en_polvo.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Creatina",
+        "precio": 18000,
+        "imagen": "imagenes/Creatina.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Pre-Entreno",
+        "precio": 15000,
+        "imagen": "imagenes/suplemento_gym.jpg"
+    }
+
+        
+]

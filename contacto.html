@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contacto.css">
+
+    <link rel="icon" href="imagenes/logo_sin_fondo.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>Contacto - THE BRONX FITNESS</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="titulo-header">
+            <h1>The Bronx Fitness</h1>
+            <h2>Contacto</h2>
+        </div>
+        <img src="imagenes/logo_sin_fondo.png" alt="Logo del gimnasio">
+    </header>
+
+    <nav class="menu">
+        <ul class="flex-menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#servicios">Servicios</a></li>
+            <li><a href="index.html#productos">Productos</a></li>
+            <li><a href="index.html#precios">Precios</a></li>
+            <li><a href="contacto.html" class="activo">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="main">
+
+        <section class="seccion-contacto">
+            <h2>Contacto</h2>
+
+            <p>Completá el formulario y nos comunicaremos con vos a la brevedad.</p>
+
+            <form action="https://formspree.io/f/xkgqdlpw" method="POST" class="formulario-contacto">
+
+                <label>
+                    Nombre:
+                    <input type="text" name="nombre" required>
+                </label>
+
+                <label>
+                    Email:
+                    <input type="email" name="email" required>
+                </label>
+
+                <label>
+                    Mensaje:
+                    <textarea name="mensaje" required></textarea>
+                </label>
+
+                <input type="hidden" name="_next" value="https://your-website.com/thank-you">
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <div class="iframe-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10822.9522143952!2d-58.373328469121624!3d-34.63471663850796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a335bc39e53d1f%3A0x64c31c9141376e15!2sTHE%20BRONX%20FITNESS!5e1!3m2!1ses-419!2sar!4v1761493550489!5m2!1ses-419!2sar"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 THE BRONX FITNESS. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
